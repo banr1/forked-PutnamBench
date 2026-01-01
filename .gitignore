@@ -13,3 +13,5 @@ isabelle_archive/
 lean4_archive/
 
 split_into_files.py
+
+node_modules/
